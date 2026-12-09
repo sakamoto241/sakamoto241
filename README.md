@@ -28,7 +28,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://sakamoto241.github.io/game/yumi.html"><img src="https://raw.githubusercontent.com/sakamoto241/game/claude/dq-roguelike-town-game-9o0uwh/screenshots/yumi.jpg" alt="月下の忍"></a><br><b><a href="https://sakamoto241.github.io/game/yumi.html">月下の忍</a></b><br><sub>止まると手裏剣を投げる、和風の妖怪退治ローグライク</sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="https://sakamoto241.github.io/game/sukui.html"><img src="https://raw.githubusercontent.com/sakamoto241/game/claude/dq-roguelike-town-game-9o0uwh/screenshots/sukui.jpg" alt="夜店すくい"></a><br><b><a href="https://sakamoto241.github.io/game/sukui.html">夜店すくい</a></b><br><sub>ポイが破れる前に金魚をすくってお椀へ。夏祭りの夜の金魚すくい</sub></td>
 </tr>
 </table>
 
